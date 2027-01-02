@@ -1,8 +1,8 @@
 # Privacy Policy
 
-NZ Citizenship Test & Life (Android and iOS app) · Last updated: December 2026
+NZ Citizenship Test (Android and iOS app) · Last updated: January 2027
 
-This policy explains what information the "NZ Citizenship Test & Life" app (the "App") handles and why. It applies to the App on Android (Google Play) and on iPhone and iPad (App Store). The App is an independent study tool. It is not affiliated with, endorsed by, or sponsored by the New Zealand Government, the Department of Internal Affairs, Immigration New Zealand, or any government agency.
+This policy explains what information the "NZ Citizenship Test" app (the "App") handles and why. It applies to the App on Android (Google Play) and on iPhone and iPad (App Store). The App is an independent study tool. It is not affiliated with, endorsed by, or sponsored by the New Zealand Government, the Department of Internal Affairs, Immigration New Zealand, or any government agency.
 
 The App is published by Sakir Yenilmez, Germany, who is responsible for the processing described here (see the [Impressum](impressum/) for the full address).
 
@@ -12,7 +12,7 @@ The App does not ask you to create an account, and we do not collect your name, 
 
 ## 2. Data stored on your device
 
-Your study progress (which questions you have answered, bookmarks, mock test results), your settings (app language, guide language, listening speed and pause), your answer to the welcome question (living in New Zealand or thinking of moving), and whether you have bought Premium are stored on your device. We do not receive your study progress or settings. This data is deleted when you uninstall the App, unless your device's own backup service restores it.
+Your study progress (which questions you have answered, bookmarks, mock test results), your settings (app language, guide language, listening speed and pause), your answer to the welcome question (living in New Zealand or thinking of moving), and whether you have Premium are stored on your device. We do not receive your study progress or settings. This data is deleted when you uninstall the App, unless your device's own backup service restores it.
 
 ## 3. Listen mode
 
@@ -22,7 +22,7 @@ Listen mode reads questions aloud using your device's built-in text-to-speech se
 
 We use Google Analytics for Firebase to understand how features are used. Events contain only app information such as a question number, a question category, a guide or feature name, a purchase status, or a mock test result. Firebase may automatically collect standard technical information such as device model, operating system version, app version, approximate country, device identifiers, and a randomly generated app-instance identifier. This data is used to improve the App and is not used by us to identify you.
 
-We also use Firebase Remote Config to adjust app settings, such as how often ads appear, without an app update.
+We also use Firebase Remote Config to adjust app settings, such as how often ads appear and whether new users join as founding members, without an app update.
 
 ## 5. Advertising
 
@@ -35,7 +35,9 @@ Purchasing Premium removes ads.
 
 ## 6. In-app purchases
 
-Premium is a one-time purchase. Payments are processed by Google Play on Android and by Apple's App Store on iPhone and iPad. We never see or store your payment information. The App only receives confirmation of your purchase so it can unlock Premium. "Restore Purchase" asks the store again for that confirmation.
+Premium is available as a one-time purchase or, where offered, as a monthly subscription. Premium owners can also leave an optional tip. All payments are processed by Google Play on Android and by Apple's App Store on iPhone and iPad. Payment details are handled by Google or Apple; we never see or store your payment information. The App only receives confirmation of your purchases, including whether a subscription is still active, so it can unlock Premium. A subscription renews automatically until you cancel it in your Google Play or App Store account settings. "Restore Purchase" asks the store again for that confirmation.
+
+Early users may receive Premium for free as founding members. This status is stored only on your device.
 
 ## 7. Links to other websites
 
